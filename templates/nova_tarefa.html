@@ -1,0 +1,15 @@
+{{template "components/header.html"}}
+
+<h2>🆕 Nova Tarefa</h2>
+
+<form action="/nova" method="POST">
+    <label for="titulo">Título:</label><br>
+    <input type="text" id="titulo" name="titulo" required><br><br>
+
+    <label for="descricao">Descrição:</label><br>
+    <textarea id="descricao" name="descricao" rows="4" required></textarea><br><br>
+
+    <button type="submit">Adicionar</button>
+</form>
+
+{{template "components/footer.html"}}

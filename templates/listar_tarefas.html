@@ -1,0 +1,22 @@
+{{template "components/header.html"}}
+
+<h2>📋 Lista de Tarefas</h2>
+
+{{if .}}
+<ul>
+    {{range .}}
+    <li>
+        <strong>{{.Titulo}}</strong> - {{.Descricao}}
+        {{if .Concluida}}
+            ✅ (Concluída)
+        {{else}}
+            <a href="/concluir?id={{.ID}}">Concluir</a>
+        {{end}}
+    </li>
+    {{end}}
+</ul>
+{{else}}
+<p>Nenhuma tarefa encontrada.</p>
+{{end}}
+
+{{template "components/footer.html"}}
